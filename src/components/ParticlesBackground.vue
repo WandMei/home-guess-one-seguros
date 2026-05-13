@@ -15,7 +15,7 @@ let mouse = { x: -1000, y: -1000 }
 const particleCount = 120
 const connectDistance = 120
 const mouseRadius = 150
-const baseColor = '0, 219, 255' // #00dbff
+const baseColor = '95, 227, 119' // #00dbff
 
 class Particle {
   constructor(x, y, angle) {

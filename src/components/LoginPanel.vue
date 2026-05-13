@@ -8,7 +8,7 @@
     <!-- Formulário de login -->
     <main class="login-main">
       <div class="login-form-wrapper">
-        <h1 class="login-title">Guess One – Login</h1>
+        <h1 class="login-title">Guess One – Seguros</h1>
         <p class="login-subtitle">
           Conecte-se à produtividade! Faça o login na nossa plataforma interna
         </p>

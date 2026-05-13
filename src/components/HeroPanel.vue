@@ -4,12 +4,26 @@
     <div class="hero-content">
       <GuessLogo variant="full" theme="dark" />
       <p class="hero-tagline">
-        <h4>O match perfeito entre tecnologia e mercado imobiliário</h4>
+        <h5>A conexão inteligente entre tecnologia <br> proteção e segurança para o mercado imobiliário</h5>
       </p>
     </div>
     <div class="hero-footer">
-      <p>A tecnologia que transforma o mercado imobiliário 
-        <br> através da inteligência, integração e inovação</p>
+      <p>Imobiliárias, corretores e seguradoras conectados<br>com inteligência, segurança e velocidade</p>
+    </div>
+
+    <!-- Container de parceiros no canto inferior direito -->
+    <div class="partners-container">
+      <div class="partner-item chave-garantida-item">
+        <img src="/chave-garantida-logo.png" alt="Chave Garantida" class="partner-logo chave-logo" />
+        <span class="partner-text">Partners Business</span>
+      </div>
+    </div>
+    <!-- Container de seguradoras no canto inferior esquerdo -->
+    <div class="seguradoras-container">
+      <div class="partner-item seguradoras-item">
+        <img src="/logos-seguradoras.png" alt="Seguradoras" class="partner-logo seguradoras-logo" />
+        <span class="seguradoras-text">Seguradoras Parceiras</span>
+      </div>
     </div>
   </section>  
 </template>
@@ -22,7 +36,7 @@ import ParticlesBackground from './ParticlesBackground.vue'
 <style scoped>
 .hero-panel {
   flex: 1;
-  background: linear-gradient(rgba(0, 34, 51, 0.34), rgba(0, 34, 51, 0.53)), url('/background.png');
+  background: linear-gradient(rgba(0, 0, 0, 0.34), rgba(0, 0, 0, 0.53)), url('/background.png');
   background-size: cover;
   background-position: center;
   display: flex;
@@ -52,7 +66,7 @@ import ParticlesBackground from './ParticlesBackground.vue'
   font-weight: 200;
   color: rgba(255, 255, 255, 0.98);
   letter-spacing: 0.5px;
-  text-align: left;
+  text-align: center;
 }
 
 .hero-footer {
@@ -95,6 +109,74 @@ import ParticlesBackground from './ParticlesBackground.vue'
   background: radial-gradient(circle, rgba(30, 111, 168, 0.12) 0%, transparent 70%);
   bottom: -40px;
   right: 40px;
+}
+
+/* Área dos Parceiros no Canto Inferior Direito */
+.partners-container {
+  position: absolute;
+  bottom: 64px;
+  right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  z-index: 10;
+  
+  /* Parâmetros (variáveis) para ajuste de tamanho facilitado */
+  --chave-logo-width: 200px;
+  --seguradoras-logo-width: 180px;
+  --partner-text-size: 12px;
+}
+
+.seguradoras-container {
+  position: absolute;
+  bottom: 32px;
+  left: 40px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  z-index: 10;
+
+    /* Parâmetros (variáveis) para ajuste de tamanho facilitado */
+  --seguradoras-text-size: 10px;
+}
+
+.partner-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.chave-logo {
+  width: var(--chave-logo-width);
+  height: auto;
+  object-fit: contain;
+}
+
+.seguradoras-logo {
+  width: var(--seguradoras-logo-width);
+  height: 240px;
+  object-fit: contain;
+}
+
+.partner-text {
+  font-family: var(--font-poppins, 'Poppins', sans-serif);
+  font-size: var(--partner-text-size);
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 1pxx;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.seguradoras-text {
+  font-family: var(--font-poppins, 'Poppins', sans-serif);
+  font-size: var(--seguradoras-text-size);
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 1pxx;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-weight: 500;
 }
 
 @media (max-width: 768px) {
